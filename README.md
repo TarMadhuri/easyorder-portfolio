@@ -1,16 +1,61 @@
-# React + Vite
+# EasyOrder – Invoice Management Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+EasyOrder is a web-based invoice management application designed to simplify the billing process for small businesses.
 
-Currently, two official plugins are available:
+The application allows users to create delivery notes, manage invoice items, calculate totals automatically, and add digital signatures.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Create and edit delivery notes.
+- Manage invoice details, including customer and shipping information.
+- Add, edit, and remove product items.
+- Automatically calculate item amounts and invoice totals.
+- Add digital signatures by typing or drawing.
+- Print invoices or save them as PDF.
+- Responsive user interface for desktop and mobile devices.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the Oxlint configuration
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Live Demo
+
+[Try EasyOrder](https://easyorder-portfolio1.vercel.app)
+
+## Source Code
+
+[GitHub Repository](https://github.com/TarMadhuri/easyorder-portfolio)
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/TarMadhuri/easyorder-portfolio.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd easyorder-portfolio
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Project Purpose
+
+This project was developed as a personal portfolio project to practice frontend development and build a practical billing solution for small business operations.
