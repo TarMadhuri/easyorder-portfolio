@@ -1,0 +1,561 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f1f3f5;
+  color: #252a31;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 30px 20px 60px;
+}
+
+.topbar {
+  max-width: 1100px;
+  margin: 0 auto 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.brand span {
+  color: #25865d;
+}
+
+.topbar p {
+  margin: 5px 0 0;
+  color: #77808a;
+  font-size: 13px;
+}
+
+.print-button,
+.add-button {
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 18px;
+  background: #25865d;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.document {
+  max-width: 1100px;
+  margin: auto;
+  background: white;
+  padding: 48px;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.08);
+}
+
+.document-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* ---------- Company block (left aligned) ---------- */
+.company {
+  flex: 1;
+  padding-top: 0;
+  text-align: left;
+}
+
+.company h2 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: left;
+  text-transform: uppercase;
+} .company-name {
+  font-weight: 800 !important;
+}
+
+.company textarea,
+.company input {
+  display: block;
+  width: 100%;
+  margin: 0 0 4px;
+  padding: 4px 0;
+  border: 0;
+  outline-color: #25865d;
+  background: transparent;
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: left;
+  resize: none;
+}
+
+.company textarea {
+  min-height: 50px;
+  overflow: hidden;
+}
+
+/* ---------- Document info ---------- */
+.document-info {
+  width: 340px;
+}
+
+.document-info h1 {
+  margin: 0 0 15px;
+  text-align: right;
+  font-size: 30px;
+}
+
+.document-info label {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  align-items: center;
+  margin-bottom: 5px;
+  background: #f0f1f2;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.document-info label input {
+  min-width: 0;
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #ddd;
+  background: white;
+}
+
+/* ---------- Customer ---------- */
+.customer-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin: 35px 0;
+}
+
+.address-box {
+  border: 1px solid #777;
+  min-height: 145px;
+}
+
+.address-box h3 {
+  margin: 0;
+  padding: 10px;
+  background: #e8e9eb;
+  font-size: 14px;
+}
+
+.address-box textarea {
+  width: 100%;
+  min-height: 105px;
+  border: 0;
+  outline-color: #25865d;
+  padding: 12px;
+  resize: vertical;
+}
+
+/* ---------- Items table ---------- */
+.table-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+th {
+  padding: 12px 7px;
+  background: #e8e9eb;
+  border: 1px solid #999;
+  font-size: 12px;
+  text-align: center;
+}
+
+td {
+  padding: 5px;
+  border: 1px solid #bbb;
+}
+
+td input,
+td select {
+  width: 100%;
+  min-width: 48px;
+  border: 0;
+  outline-color: #25865d;
+  padding: 6px 3px;
+  background: transparent;
+  font-size: 12px;
+}
+
+td:first-child {
+  min-width: 180px;
+}
+
+td:nth-child(2),
+td:nth-child(3) {
+  min-width: 75px;
+}
+
+td:nth-child(4),
+td:nth-child(6) {
+  min-width: 75px;
+}
+
+.amount {
+  text-align: right;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.add-button {
+  margin-top: 15px;
+  padding: 9px 14px;
+  font-size: 13px;
+}
+
+.remove-button {
+  border: 0;
+  background: #fff0f0;
+  color: #c43c3c;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* ---------- Summary ---------- */
+.summary {
+  width: 390px;
+  max-width: 100%;
+  margin: 25px 0 25px auto;
+  border: 1px solid #999;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #bbb;
+}
+
+.summary-row:last-child {
+  border-bottom: 0;
+}
+
+.summary-row strong,
+.summary-row span {
+  padding: 12px;
+  font-size: 14px;
+}
+
+.summary-row > strong:first-child {
+  flex: 1;
+  background: #e8e9eb;
+}
+
+.payment-input {
+  width: 130px;
+  padding: 10px;
+  border: 0;
+  text-align: right;
+  outline-color: #25865d;
+}
+
+.balance-row strong:last-child {
+  color: #25865d;
+}
+
+/* ---------- Signature ---------- */
+.signature-section {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  border: 1px solid #999;
+  text-align: center;
+}
+
+.signature-section > div {
+  padding: 25px 15px;
+}
+
+.signature-section > div:first-child {
+  border-right: 1px solid #999;
+}
+
+.signature-section p {
+  margin: 5px 0 18px;
+  font-size: 12px;
+}
+
+.signature-line {
+  width: 65%;
+  height: 35px;
+  margin: 15px auto 0;
+  border-bottom: 1px solid #555;
+}
+
+.second-line {
+  margin-top: 10px;
+}
+
+.receiver {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.receiver p:first-child {
+  margin-bottom: 15px;
+}
+
+.document-footer {
+  text-align: center;
+  color: #777;
+  font-size: 12px;
+  padding-top: 20px;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 700px) {
+  .app {
+    padding: 15px 8px;
+  }
+
+  .document {
+    padding: 18px 12px;
+  }
+
+  .document-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .document-info {
+    width: 100%;
+  }
+
+  .customer-section {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .signature-section {
+    grid-template-columns: 1fr;
+  }
+
+  .signature-section > div:first-child {
+    border-right: 0;
+    border-bottom: 1px solid #999;
+  }
+
+  .topbar {
+    gap: 10px;
+  }
+
+  .print-button {
+    padding: 10px;
+    font-size: 12px;
+  }
+}
+
+/* ---------- Print (fit on one A4 page) ---------- */
+@page {
+  size: A4;
+  margin: 8mm;
+}
+
+@media print {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background: white;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .app {
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+  }
+
+  .topbar,
+  .no-print {
+    display: none !important;
+  }
+
+  .document {
+    max-width: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    border: none;
+    zoom: 0.8; /* ลดเป็น 0.7 ถ้ายังล้น / เพิ่มเป็น 0.9 ถ้าเหลือที่ว่าง */
+  }
+
+  .document-header,
+  .customer-section,
+  .items-section,
+  .summary,
+  .signature-section {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .document-header {
+    gap: 24px;
+  }
+
+  .document-info h1 {
+    margin-bottom: 8px;
+  }
+
+  .customer-section {
+    margin: 18px 0;
+    gap: 20px;
+  }
+
+  .address-box {
+    min-height: 90px;
+  }
+
+  .address-box textarea {
+    min-height: 65px;
+    height: 65px;
+  }
+
+  .summary {
+    margin: 15px 0 15px auto;
+  }
+
+  .signature-section > div {
+    padding: 15px 12px;
+  }
+
+  .document-footer {
+    padding-top: 10px;
+  }
+
+  input,
+  textarea,
+  select {
+    color: black !important;
+    resize: none;
+  }
+
+  .company textarea,
+  .company input,
+  .address-box textarea,
+  td input,
+  td select,
+  .payment-input {
+    appearance: none;
+    -webkit-appearance: none;
+  }
+
+  .company input {
+    white-space: nowrap;
+    overflow: visible;
+  }
+
+  .table-scroll {
+    overflow: visible;
+  }
+}
+/* ---------- Signature Fields ---------- */
+
+.signature-left {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.signature-field {
+  width: 100%;
+  text-align: center;
+}
+
+.signature-title {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.signature-name {
+  display: block;
+  box-sizing: border-box;
+  width: 65%;
+  margin: 0 auto 6px;
+  padding: 5px;
+  border: 0;
+  border-bottom: 1px solid #aaa;
+  border-radius: 0;
+  background: transparent;
+  font-size: 12px;
+  text-align: center;
+}
+
+.signature-pad {
+  width: 65%;
+  height: 65px;
+  margin: 0 auto;
+  border-bottom: 1px solid #555;
+  background: white;
+  overflow: hidden;
+}
+
+.signature-pad canvas {
+  display: block;
+  width: 100%;
+  height: 65px;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.signature-clear {
+  margin-top: 5px;
+  padding: 4px 9px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #f5f5f5;
+  color: #555;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.receiver .signature-field {
+  margin-top: 12px;
+}
+
+@media print {
+  .signature-clear {
+    display: none !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .signature-left {
+    gap: 16px;
+  }
+
+  .signature-name,
+  .signature-pad {
+    width: 85%;
+  }
+}
+
